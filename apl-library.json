@@ -1,0 +1,20 @@
+{
+  "name": "retworkx",
+  "package": "retworkx",
+  "version": "1.0.0",
+  "title": "مكتبة retworkx للغة APL",
+  "description": "مكتبة retworkx للغة APL. كلمات عربية للغة APL تلف حزمة retworkx.",
+  "entry": "retworkx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "retworkx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "retworkx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-retworkx"
+}
